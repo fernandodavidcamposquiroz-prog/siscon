@@ -1,0 +1,12 @@
+# Bases de datos
+*.sql.backup
+*.dump
+
+# Configuraciones locales
+*.local
+
+# Logs
+*.log
+
+#sql
+datos_solicitudes_prueba.sql
